@@ -1,9 +1,9 @@
 [
   {
     "full_name": "anomalyco/opencode",
-    "stargazers_count": 229516,
-    "open_issues_count": 4187,
-    "forks_count": 31258
+    "stargazers_count": 230430,
+    "open_issues_count": 4189,
+    "forks_count": 31448
   },
   {
     "full_name": "FULU-Foundation/CRW-Extension",
@@ -37,9 +37,9 @@
   },
   {
     "full_name": "rustdesk/rustdesk",
-    "stargazers_count": 131772,
-    "open_issues_count": 237,
-    "forks_count": 21330
+    "stargazers_count": 132496,
+    "open_issues_count": 234,
+    "forks_count": 21518
   },
   {
     "full_name": "realworld-angular/realworld-angular",
@@ -49,13 +49,13 @@
   },
   {
     "full_name": "KillerCodeMonkey/ngx-quill",
-    "stargazers_count": 1853,
+    "stargazers_count": 1854,
     "open_issues_count": 13,
     "forks_count": 269
   },
   {
     "full_name": "withfig/fig",
-    "stargazers_count": 2001,
+    "stargazers_count": 2000,
     "open_issues_count": 738,
     "forks_count": 66
   },
@@ -91,7 +91,7 @@
   },
   {
     "full_name": "reactive-python/reactpy",
-    "stargazers_count": 8149,
+    "stargazers_count": 8146,
     "open_issues_count": 51,
     "forks_count": 330
   },
@@ -105,19 +105,19 @@
     "full_name": "googlemaps/google-maps-services-python",
     "stargazers_count": 4980,
     "open_issues_count": 79,
-    "forks_count": 1359
+    "forks_count": 1358
   },
   {
     "full_name": "microsoft/AI-For-Beginners",
-    "stargazers_count": 71295,
-    "open_issues_count": 12,
-    "forks_count": 13883
+    "stargazers_count": 71466,
+    "open_issues_count": 13,
+    "forks_count": 13942
   },
   {
     "full_name": "bobby-didcoding/drf_course",
-    "stargazers_count": 295,
+    "stargazers_count": 296,
     "open_issues_count": 10,
-    "forks_count": 254
+    "forks_count": 253
   },
   {
     "full_name": "titiodus/dizzy-eggz",
@@ -127,15 +127,15 @@
   },
   {
     "full_name": "github/gitignore",
-    "stargazers_count": 176472,
-    "open_issues_count": 16,
-    "forks_count": 81989
+    "stargazers_count": 176497,
+    "open_issues_count": 18,
+    "forks_count": 81976
   },
   {
     "full_name": "pytest-dev/pytest",
-    "stargazers_count": 14771,
-    "open_issues_count": 956,
-    "forks_count": 3788
+    "stargazers_count": 14820,
+    "open_issues_count": 949,
+    "forks_count": 3853
   },
   {
     "full_name": "ifeoluwatomiii/space-kangaroo",
@@ -157,26 +157,26 @@
   },
   {
     "full_name": "realpython/materials",
-    "stargazers_count": 5230,
-    "open_issues_count": 111,
-    "forks_count": 5254
+    "stargazers_count": 5231,
+    "open_issues_count": 116,
+    "forks_count": 5264
   },
   {
     "full_name": "microsoft/AcademicContent",
     "stargazers_count": 2823,
     "open_issues_count": 0,
-    "forks_count": 947
+    "forks_count": 948
   },
   {
     "full_name": "prakhar1989/docker-curriculum",
-    "stargazers_count": 6127,
+    "stargazers_count": 6128,
     "open_issues_count": 23,
-    "forks_count": 2227
+    "forks_count": 2228
   },
   {
     "full_name": "freeCodeCamp/freeCodeCamp",
-    "stargazers_count": 459697,
-    "open_issues_count": 154,
-    "forks_count": 47394
+    "stargazers_count": 459814,
+    "open_issues_count": 153,
+    "forks_count": 47354
   }
 ]
